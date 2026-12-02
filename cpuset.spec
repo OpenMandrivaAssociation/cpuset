@@ -1,10 +1,10 @@
 Summary:	Allows manipulation of cpusets on system and provides higher level functions
 Name:		cpuset
 Version:	1.6.2
-Release:	3
+Release:	4
 License:	GPLv2
 Group:		System/Kernel and hardware
-Url:		https://code.google.com/p/cpuset
+Url:		https://github.com/SUSE/cpuset
 Source0:	https://github.com/lpechacek/cpuset/archive/v%{version}.tar.gz
 BuildRequires:	pkgconfig(python3)
 BuildRequires:	python%{pyver}dist(setuptools)
